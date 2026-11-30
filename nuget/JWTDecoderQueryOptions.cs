@@ -11,7 +11,7 @@ namespace APIVerve.API.JWTDecoder
     public class JWTDecoderQueryOptions
     {
         /// <summary>
-        /// JWT token to decode
+        /// JWT token to decode; a pasted Authorization header value (Bearer <token>) is accepted
         /// </summary>
         [JsonProperty("token")]
         public string Token { get; set; }
