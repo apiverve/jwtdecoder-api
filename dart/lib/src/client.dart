@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/jwtdecoder?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [token] (required) - JWT token to decode
+/// * [token] (required) - JWT token to decode; a pasted Authorization header value (Bearer <token>) is accepted
 /// * [publicKey] - Public key to verify the signature with: a PEM public key, a PEM X.509 certificate, or a JWK (as a JSON object or string). Asymmetric algorithms only; HMAC secrets are refused and keys are never fetched from URLs. Omit it to decode only.
 class JwtdecoderClient {
   final String apiKey;
