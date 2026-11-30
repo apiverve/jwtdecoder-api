@@ -95,7 +95,9 @@ paths:
               properties:
                 token:
                   type: string
-                  description: JWT token to decode
+                  description: >-
+                    JWT token to decode; a pasted Authorization header value
+                    (Bearer <token>) is accepted
                 publicKey:
                   type: string
                   description: >-
